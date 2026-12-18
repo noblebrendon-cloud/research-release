@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the archived Research Release workflow using the version DOI."
+type: software
+title: Research Release
+version: "1.0"
+date-released: "2026-12-17"
+authors:
+  - family-names: Coleman
+    given-names: Brendon R.
+doi: 10.5281/zenodo.25366675
+repository-code: "https://github.com/noblebrendon-cloud/research-release"
+url: "https://brendonrcoleman.com/methods/research-release/"
+abstract: >-
+  An agent-assisted research release workflow with an offline Python tool
+  for file inventories, repeatable ZIP packaging and download comparisons.
+  The release includes the instructions, a handbook, a worked example,
+  a blank release record and tests.
+keywords:
+  - research software
+  - reproducibility
+  - provenance
+  - AI agents
+  - research workflows

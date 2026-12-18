@@ -1,0 +1,14 @@
+interface:
+  display_name: Research Release
+  short_description: Verify and release research on GitHub, Zenodo and the web
+  default_prompt: Use $research-release to prepare a reproducible release of this
+    project and show me the evidence and any unresolved decisions before publication.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
